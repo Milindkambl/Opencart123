@@ -1,0 +1,12 @@
+PageObjects\Loginpage.class
+PageObjects\HomePage.class
+testCases\TC002_logintest.class
+testCases\TC003_LoginDDT.class
+testCases\TC001_AccountRegistration.class
+PageObjects\Basepage.class
+PageObjects\Myaccountpage.class
+testBase\BaseClass.class
+Utilities\ExcelUtility.class
+PageObjects\Accountregistrationpage.class
+Utilities\DataProviders.class
+Utilities\ExtentReportManager.class

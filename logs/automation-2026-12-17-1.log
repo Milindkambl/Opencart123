@@ -1,0 +1,95 @@
+2026-12-17 15:08:33.353 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+2026-12-17 15:08:33.382 [main] INFO  testCases.TC003_LoginDDT - Testing with Email: admin@test.com | Expected: Valid
+2026-12-17 15:08:45.635 [main] ERROR testCases.TC003_LoginDDT - Valid credentials -> Login Failed (Test Failed)
+2026-12-17 15:08:45.660 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+2026-12-17 15:08:45.661 [main] INFO  testCases.TC003_LoginDDT - Testing with Email: invalid_user@test.com | Expected: Invalid
+2026-12-17 15:08:57.645 [main] INFO  testCases.TC003_LoginDDT - Invalid credentials -> Login Failed as expected (Test Passed)
+2026-12-17 15:08:57.647 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+2026-12-17 15:08:57.653 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+2026-12-17 15:08:57.654 [main] INFO  testCases.TC003_LoginDDT - Testing with Email: admin@test.com | Expected: Invalid
+2026-12-17 15:09:09.263 [main] INFO  testCases.TC003_LoginDDT - Invalid credentials -> Login Failed as expected (Test Passed)
+2026-12-17 15:09:09.265 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+2026-12-17 15:09:09.274 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+2026-12-17 15:09:09.274 [main] INFO  testCases.TC003_LoginDDT - Testing with Email: wrong@test.com | Expected: Invalid
+2026-12-17 15:09:22.302 [main] INFO  testCases.TC003_LoginDDT - Invalid credentials -> Login Failed as expected (Test Passed)
+2026-12-17 15:09:22.302 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+2026-12-17 15:09:22.313 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+2026-12-17 15:09:22.313 [main] INFO  testCases.TC003_LoginDDT - Testing with Email: demo_user@test.com | Expected: Valid
+2026-12-17 15:09:32.990 [main] ERROR testCases.TC003_LoginDDT - Valid credentials -> Login Failed (Test Failed)
+2026-12-17 15:32:29.099 [main] INFO  testCases.TC001_AccountRegistration - ***** Starting TC001_AccountRegistrationTest *****
+2026-12-17 15:32:29.210 [main] INFO  testCases.TC001_AccountRegistration - Clicked on 'My Account' link
+2026-12-17 15:32:30.100 [main] INFO  testCases.TC001_AccountRegistration - Clicked on 'Register' link
+2026-12-17 15:32:30.107 [main] INFO  testCases.TC001_AccountRegistration - Providing customer registration details...
+2026-12-17 15:32:32.228 [main] INFO  testCases.TC001_AccountRegistration - Submitted account registration form
+2026-12-17 15:32:32.228 [main] INFO  testCases.TC001_AccountRegistration - Validating expected confirmation message...
+2026-12-17 15:32:32.270 [main] INFO  testCases.TC001_AccountRegistration - Test Passed: Account creation confirmation verified.
+2026-12-17 15:32:32.274 [main] INFO  testCases.TC001_AccountRegistration - ***** Finished TC001_AccountRegistrationTest *****
+2026-12-17 15:32:34.206 [main] INFO  testCases.TC002_logintest - ***** Starting TC002_LoginTest *****
+2026-12-17 15:32:34.272 [main] INFO  testCases.TC002_logintest - Clicked on My Account link
+2026-12-17 15:32:34.566 [main] INFO  testCases.TC002_logintest - Clicked on Login link
+2026-12-17 15:32:34.569 [main] INFO  testCases.TC002_logintest - Entering email and password from config1.properties...
+2026-12-17 15:32:34.749 [main] INFO  testCases.TC002_logintest - Clicked on Login button
+2026-12-17 15:32:46.188 [main] ERROR testCases.TC002_logintest - Login Test Failed: My Account page not displayed.
+2026-12-17 20:31:11.790 [main] INFO  testCases.TC001_AccountRegistration - OS: Windows | Launching browser: Chrome
+2026-12-17 20:31:22.083 [main] INFO  testCases.TC001_AccountRegistration - Opened URL: https://tutorialsninja.com/demo/
+2026-12-17 20:31:22.118 [main] INFO  testCases.TC001_AccountRegistration - ***** Starting TC001_AccountRegistrationTest *****
+2026-12-17 20:31:22.240 [main] INFO  testCases.TC001_AccountRegistration - Clicked on 'My Account' link
+2026-12-17 20:31:22.664 [main] INFO  testCases.TC001_AccountRegistration - Clicked on 'Register' link
+2026-12-17 20:31:22.671 [main] INFO  testCases.TC001_AccountRegistration - Providing customer registration details...
+2026-12-17 20:31:23.111 [main] INFO  testCases.TC001_AccountRegistration - Submitted account registration form
+2026-12-17 20:31:23.111 [main] INFO  testCases.TC001_AccountRegistration - Validating expected confirmation message...
+2026-12-17 20:31:25.278 [main] INFO  testCases.TC001_AccountRegistration - Test Passed: Account creation confirmation verified.
+2026-12-17 20:31:25.281 [main] INFO  testCases.TC001_AccountRegistration - ***** Finished TC001_AccountRegistrationTest *****
+2026-12-17 20:31:25.291 [main] INFO  testCases.TC001_AccountRegistration - Closing browser...
+2026-12-17 20:31:25.642 [main] INFO  testCases.TC002_logintest - OS: Windows | Launching browser: Chrome
+2026-12-17 20:31:28.103 [main] INFO  testCases.TC002_logintest - Opened URL: https://tutorialsninja.com/demo/
+2026-12-17 20:31:28.106 [main] INFO  testCases.TC002_logintest - ***** Starting TC002_LoginTest *****
+2026-12-17 20:31:28.175 [main] INFO  testCases.TC002_logintest - Clicked on My Account link
+2026-12-17 20:31:28.461 [main] INFO  testCases.TC002_logintest - Clicked on Login link
+2026-12-17 20:31:28.464 [main] INFO  testCases.TC002_logintest - Entering email and password from config1.properties...
+2026-12-17 20:31:30.358 [main] INFO  testCases.TC002_logintest - Clicked on Login button
+2026-12-17 20:31:30.393 [main] INFO  testCases.TC002_logintest - Login Test Passed: My Account page displayed.
+2026-12-17 20:31:30.393 [main] INFO  testCases.TC002_logintest - ***** Finished TC002_LoginTest *****
+2026-12-17 20:31:30.396 [main] INFO  testCases.TC002_logintest - Closing browser...
+2026-12-17 20:40:52.492 [main] INFO  testCases.TC001_AccountRegistration - OS: Windows | Launching browser: Chrome
+2026-12-17 20:40:56.214 [main] INFO  testCases.TC001_AccountRegistration - Opened URL: https://tutorialsninja.com/demo/
+2026-12-17 20:40:56.248 [main] INFO  testCases.TC001_AccountRegistration - ***** Starting TC001_AccountRegistrationTest *****
+2026-12-17 20:40:56.357 [main] INFO  testCases.TC001_AccountRegistration - Clicked on 'My Account' link
+2026-12-17 20:40:56.893 [main] INFO  testCases.TC001_AccountRegistration - Clicked on 'Register' link
+2026-12-17 20:40:56.898 [main] INFO  testCases.TC001_AccountRegistration - Providing customer registration details...
+2026-12-17 20:40:59.805 [main] INFO  testCases.TC001_AccountRegistration - Submitted account registration form
+2026-12-17 20:40:59.806 [main] INFO  testCases.TC001_AccountRegistration - Validating expected confirmation message...
+2026-12-17 20:40:59.849 [main] INFO  testCases.TC001_AccountRegistration - Test Passed: Account creation confirmation verified.
+2026-12-17 20:40:59.853 [main] INFO  testCases.TC001_AccountRegistration - ***** Finished TC001_AccountRegistrationTest *****
+2026-12-17 20:40:59.866 [main] INFO  testCases.TC001_AccountRegistration - Closing browser...
+2026-12-17 20:41:00.200 [main] INFO  testCases.TC002_logintest - OS: Windows | Launching browser: Chrome
+2026-12-17 20:41:17.430 [main] INFO  testCases.TC002_logintest - Opened URL: https://tutorialsninja.com/demo/
+2026-12-17 20:41:17.433 [main] INFO  testCases.TC002_logintest - ***** Starting TC002_LoginTest *****
+2026-12-17 20:41:17.559 [main] INFO  testCases.TC002_logintest - Clicked on My Account link
+2026-12-17 20:41:18.445 [main] INFO  testCases.TC002_logintest - Clicked on Login link
+2026-12-17 20:41:18.447 [main] INFO  testCases.TC002_logintest - Entering email and password from config1.properties...
+2026-12-17 20:41:19.018 [main] INFO  testCases.TC002_logintest - Clicked on Login button
+2026-12-17 20:41:20.508 [main] INFO  testCases.TC002_logintest - Login Test Passed: My Account page displayed.
+2026-12-17 20:41:20.508 [main] INFO  testCases.TC002_logintest - ***** Finished TC002_LoginTest *****
+2026-12-17 20:41:20.510 [main] INFO  testCases.TC002_logintest - Closing browser...
+2026-12-17 20:47:59.941 [main] INFO  testCases.TC001_AccountRegistration - OS: Windows | Launching browser: Chrome
+2026-12-17 20:48:03.276 [main] INFO  testCases.TC001_AccountRegistration - Opened URL: https://tutorialsninja.com/demo/
+2026-12-17 20:48:03.317 [main] INFO  testCases.TC001_AccountRegistration - ***** Starting TC001_AccountRegistrationTest *****
+2026-12-17 20:48:03.408 [main] INFO  testCases.TC001_AccountRegistration - Clicked on 'My Account' link
+2026-12-17 20:48:03.898 [main] INFO  testCases.TC001_AccountRegistration - Clicked on 'Register' link
+2026-12-17 20:48:03.902 [main] INFO  testCases.TC001_AccountRegistration - Providing customer registration details...
+2026-12-17 20:48:04.354 [main] INFO  testCases.TC001_AccountRegistration - Submitted account registration form
+2026-12-17 20:48:04.355 [main] INFO  testCases.TC001_AccountRegistration - Validating expected confirmation message...
+2026-12-17 20:48:06.373 [main] INFO  testCases.TC001_AccountRegistration - Test Passed: Account creation confirmation verified.
+2026-12-17 20:48:06.378 [main] INFO  testCases.TC001_AccountRegistration - ***** Finished TC001_AccountRegistrationTest *****
+2026-12-17 20:48:06.389 [main] INFO  testCases.TC001_AccountRegistration - Closing browser...
+2026-12-17 20:48:06.698 [main] INFO  testCases.TC002_logintest - OS: Windows | Launching browser: Chrome
+2026-12-17 20:48:09.631 [main] INFO  testCases.TC002_logintest - Opened URL: https://tutorialsninja.com/demo/
+2026-12-17 20:48:09.635 [main] INFO  testCases.TC002_logintest - ***** Starting TC002_LoginTest *****
+2026-12-17 20:48:09.689 [main] INFO  testCases.TC002_logintest - Clicked on My Account link
+2026-12-17 20:48:10.027 [main] INFO  testCases.TC002_logintest - Clicked on Login link
+2026-12-17 20:48:10.030 [main] INFO  testCases.TC002_logintest - Entering email and password from config1.properties...
+2026-12-17 20:48:10.211 [main] INFO  testCases.TC002_logintest - Clicked on Login button
+2026-12-17 20:48:11.945 [main] INFO  testCases.TC002_logintest - Login Test Passed: My Account page displayed.
+2026-12-17 20:48:11.945 [main] INFO  testCases.TC002_logintest - ***** Finished TC002_LoginTest *****
+2026-12-17 20:48:11.949 [main] INFO  testCases.TC002_logintest - Closing browser...
